@@ -13,6 +13,39 @@ const gh = "https://github.com/JorgeDaSilva72/";
 
 export const projects: Project[] = [
   {
+    name: "Afrique Avenir Immobilier",
+    image: "/projects/afrique-avenir.webp",
+    demo: "https://afriqueavenirimmobilier.com",
+    code: "",
+    stack: ["Next.js", "TypeScript", "Tailwind CSS"],
+    summary: {
+      fr: "Plateforme d'annonces immobilières en Côte d'Ivoire et au Bénin : recherche, achat, location et publication d'annonces.",
+      en: "Property listing platform for Côte d'Ivoire and Benin: search, buy, rent and publish listings.",
+    },
+  },
+  {
+    name: "OroSira",
+    image: "/projects/orosira.webp",
+    demo: "https://www.orosira.com",
+    code: "",
+    stack: ["Next.js", "TypeScript", "Tailwind CSS"],
+    summary: {
+      fr: "Plateformes numériques pour l'Afrique de l'Ouest : immobilier, emploi et bâtiment, en français et en anglais.",
+      en: "Digital platforms for West Africa: real estate, jobs and construction, in French and English.",
+    },
+  },
+  {
+    name: "Chez Margot",
+    image: "/projects/chez-margot.webp",
+    demo: "https://chez-margot.vercel.app",
+    code: "",
+    stack: ["Next.js"],
+    summary: {
+      fr: "Démonstration : page vitrine d'un bistrot fictif, avec réservation.",
+      en: "Demo: landing page for a fictional bistro, with booking.",
+    },
+  },
+  {
     name: "Krist Store",
     image: "/projects/amazona.webp",
     demo: "https://krist-store.vercel.app/",
