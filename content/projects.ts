@@ -57,28 +57,6 @@ export const projects: Project[] = [
     },
   },
   {
-    name: "Krist Store",
-    image: "/projects/amazona.webp",
-    demo: "https://krist-store.vercel.app/",
-    code: gh + "amazona-sanity-nextjs",
-    stack: ["Next.js", "Sanity", "Material UI"],
-    summary: {
-      fr: "Boutique en ligne complète : catalogue, parcours d'achat et gestion des produits.",
-      en: "Complete online shop: catalogue, purchase flow and product management.",
-    },
-  },
-  {
-    name: "JDS E-commerce",
-    image: "/projects/ecommerce-stripe.webp",
-    demo: "https://jds-ecommerce.vercel.app/",
-    code: gh + "ecommerce_sanity_stripe_nextjs",
-    stack: ["Next.js", "Sanity", "Stripe"],
-    summary: {
-      fr: "Site marchand avec paiement Stripe et produits modifiables en ligne.",
-      en: "Store with Stripe checkout and products that can be edited online.",
-    },
-  },
-  {
     name: "TikTik",
     image: "/projects/tiktik.webp",
     demo: "https://tiktik-nextjs-sanity-tailwind.vercel.app/",
