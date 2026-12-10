@@ -35,7 +35,7 @@ const fr = {
   work: { title: "Réalisations", note: "Une sélection de projets en ligne.", demo: "Voir le site", code: "Code" },
   about: {
     title: "À propos",
-    text: "Je m'appelle Jorge. Je développe l'interface comme le serveur, ce qui vous donne un seul interlocuteur du premier échange à la mise en ligne.",
+    text: "Je m'appelle Jorge. Ingénieur diplômé de l'ENSEA (Cergy-Pontoise), après deux ans de classes préparatoires scientifiques, je développe l'interface comme le serveur, ce qui vous donne un seul interlocuteur du premier échange à la mise en ligne.",
     skills: "Compétences",
   },
   contact: {
@@ -76,7 +76,7 @@ const en: typeof fr = {
   work: { title: "Work", note: "A selection of live projects.", demo: "Visit site", code: "Code" },
   about: {
     title: "About",
-    text: "I'm Jorge. I build both the interface and the server side, so you deal with one person from the first call to launch.",
+    text: "I'm Jorge. I hold an engineering degree from ENSEA (Cergy-Pontoise), earned after two years of intensive science preparatory classes. I build both the interface and the server side, so you deal with one person from the first call to launch.",
     skills: "Skills",
   },
   contact: {
