@@ -1,0 +1,81 @@
+import type { Lang } from "./site";
+
+export type Project = {
+  name: string;
+  image: string;
+  demo: string;
+  code: string;
+  stack: string[];
+  summary: Record<Lang, string>;
+};
+
+const gh = "https://github.com/JorgeDaSilva72/";
+
+export const projects: Project[] = [
+  {
+    name: "Krist Store",
+    image: "/projects/amazona.webp",
+    demo: "https://krist-store.vercel.app/",
+    code: gh + "amazona-sanity-nextjs",
+    stack: ["Next.js", "Sanity", "Material UI"],
+    summary: {
+      fr: "Boutique en ligne complète : catalogue, parcours d'achat et gestion des produits.",
+      en: "Complete online shop: catalogue, purchase flow and product management.",
+    },
+  },
+  {
+    name: "JDS E-commerce",
+    image: "/projects/ecommerce-stripe.webp",
+    demo: "https://jds-ecommerce.vercel.app/",
+    code: gh + "ecommerce_sanity_stripe_nextjs",
+    stack: ["Next.js", "Sanity", "Stripe"],
+    summary: {
+      fr: "Site marchand avec paiement Stripe et produits modifiables en ligne.",
+      en: "Store with Stripe checkout and products that can be edited online.",
+    },
+  },
+  {
+    name: "TikTik",
+    image: "/projects/tiktik.webp",
+    demo: "https://tiktik-nextjs-sanity-tailwind.vercel.app/",
+    code: gh + "tiktik-nextjs-sanity-tailwind",
+    stack: ["Next.js", "TypeScript", "Sanity"],
+    summary: {
+      fr: "Réseau social de partage de vidéos : connexion Google, publication, commentaires et recherche.",
+      en: "Video-sharing social app: Google sign-in, uploads, comments and search.",
+    },
+  },
+  {
+    name: "Hydaya",
+    image: "/projects/food-delivery.webp",
+    demo: "https://hydaya.netlify.app/",
+    code: gh + "food-delivery-react",
+    stack: ["React", "Redux", "Firebase"],
+    summary: {
+      fr: "Application de commande et livraison de repas.",
+      en: "Food ordering and delivery application.",
+    },
+  },
+  {
+    name: "Spotify clone",
+    image: "/projects/spotify.webp",
+    demo: "https://jds-spotify.netlify.app",
+    code: "",
+    stack: ["React", "Redux Toolkit", "Tailwind CSS"],
+    summary: {
+      fr: "Lecteur de musique avec recherche, paroles et classements.",
+      en: "Music player with search, lyrics and charts.",
+    },
+  },
+  {
+    name: "AI Image Generator",
+    image: "/projects/dalle.webp",
+    demo: "https://jds-dalle.netlify.app/",
+    code: gh + "Dalle-clone",
+    stack: ["MongoDB", "Express", "React", "Node.js"],
+    summary: {
+      fr: "Application de génération d'images par intelligence artificielle.",
+      en: "AI image generation application.",
+    },
+  },
+];
