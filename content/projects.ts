@@ -24,6 +24,17 @@ export const projects: Project[] = [
     },
   },
   {
+    name: "Afrique Avenir",
+    image: "/projects/afrique-avenir-vitrine.webp",
+    demo: "https://afrique-avenir.com/fr",
+    code: "",
+    stack: ["Next.js"],
+    summary: {
+      fr: "Site vitrine d'Afrique Avenir : présentation des services, de l'équipe et prise de contact.",
+      en: "Afrique Avenir company website: services, team and contact.",
+    },
+  },
+  {
     name: "OroSira",
     image: "/projects/orosira.webp",
     demo: "https://www.orosira.com",
@@ -32,6 +43,50 @@ export const projects: Project[] = [
     summary: {
       fr: "Plateformes numériques pour l'Afrique de l'Ouest : immobilier, emploi et bâtiment, en français et en anglais.",
       en: "Digital platforms for West Africa: real estate, jobs and construction, in French and English.",
+    },
+  },
+  {
+    name: "OroSira Immo",
+    image: "/projects/orosira-immo.webp",
+    demo: "https://immo.orosira.com",
+    code: "",
+    stack: ["Next.js"],
+    summary: {
+      fr: "Annonces immobilières au Sénégal, relues avant publication : achat, location et location saisonnière.",
+      en: "Property listings in Senegal, reviewed before publication: buy, rent and short stays.",
+    },
+  },
+  {
+    name: "OroSira Emploi",
+    image: "/projects/orosira-emploi.webp",
+    demo: "https://emploi.orosira.com",
+    code: "",
+    stack: ["Next.js"],
+    summary: {
+      fr: "Recrutement dans le bâtiment en Afrique francophone : offres d'emploi et profils d'artisans.",
+      en: "Construction recruitment in French-speaking Africa: job offers and tradespeople profiles.",
+    },
+  },
+  {
+    name: "OroSira Bati",
+    image: "/projects/orosira-bati.webp",
+    demo: "https://bati.orosira.com",
+    code: "",
+    stack: ["Next.js"],
+    summary: {
+      fr: "Mise en relation entre porteurs de travaux et artisans : dépôt de projet et devis.",
+      en: "Marketplace connecting clients with building tradespeople: post a project and get quotes.",
+    },
+  },
+  {
+    name: "Starter SaaS",
+    image: "/projects/starter-saas.webp",
+    demo: "https://starter.orosira.com",
+    code: "",
+    stack: ["Next.js", "PostgreSQL", "PawaPay"],
+    summary: {
+      fr: "Socle prêt à l'emploi pour lancer un SaaS, avec comptes, administration et paiement par mobile money.",
+      en: "Ready-made foundation for launching a SaaS, with accounts, admin and mobile money payments.",
     },
   },
   {
