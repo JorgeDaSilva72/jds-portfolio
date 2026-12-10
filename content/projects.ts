@@ -35,6 +35,17 @@ export const projects: Project[] = [
     },
   },
   {
+    name: "Resto Studio",
+    image: "/projects/resto-studio.webp",
+    demo: "https://resto-studio-vitrine.vercel.app",
+    code: "",
+    stack: ["Next.js", "Payload", "PostgreSQL"],
+    summary: {
+      fr: "Mon offre de sites pour restaurants : carte et ardoise du jour que le restaurateur met à jour lui-même.",
+      en: "My website offer for restaurants: a menu and daily specials the owner updates themselves.",
+    },
+  },
+  {
     name: "Chez Margot",
     image: "/projects/chez-margot.webp",
     demo: "https://chez-margot.vercel.app",
